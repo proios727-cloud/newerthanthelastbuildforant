@@ -162,6 +162,12 @@ def main():
     md += ["", f"## Threshold changes: {tuned or 'none'} (current take {cfg.take_threshold}, regime {cfg.regime_threshold})",
            "", f"## Question version in use: {json.loads((ROOT / 'questions.json').read_text())['version']}",
            f"Worst regime misses written to review-{day}-packet.json for question rewriting."]
+    try:  # informational only; never block the review
+        import desks
+        paper = json.loads((STATE_DIR / "paper.json").read_text())
+        md += [""] + desks.status_section(paper.get("desks", {}), desks.recent_candles(cfg))
+    except Exception as e:
+        md += ["", "## Swing desks", f"unavailable: {e!r}"]
     (REPORTS / f"review-{day}.md").write_text("\n".join(md) + "\n")
     misses.sort(key=lambda m: -m["p"])
     wrong_takes = [x for x in sig_rows if x["decision"] == "TAKE" and x["outcome"] == "STOP"]

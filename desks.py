@@ -131,12 +131,16 @@ def desk_breakout(K, enter_d=20, exit_d=10):
     return out
 
 
+def _range_inputs(K):
+    c = K["c"]
+    sd = np.array([c[max(0, i - 19):i + 1].std() for i in range(len(c))])
+    return sma(c, 20), sd, adx(K["h"], K["l"], c)
+
+
 def desk_range_revert(K, z_in=2.0, adx_max=20, hold_max=18):
     """Range mean-reversion: when ADX says no trend, buy closes below the 20-bar band, exit at the mean."""
     c, h, l = K["c"], K["h"], K["l"]
-    m = sma(c, 20)
-    sd = np.array([c[max(0, i - 19):i + 1].std() for i in range(len(c))])
-    ax = adx(h, l, c)
+    m, sd, ax = _range_inputs(K)
     pos, held, out = 0.0, 0, np.zeros(len(c))
     for i in range(len(c)):
         if pos:
@@ -149,13 +153,17 @@ def desk_range_revert(K, z_in=2.0, adx_max=20, hold_max=18):
     return out
 
 
+def _shock_inputs(K):
+    c = K["c"]
+    a = atr(K["h"], K["l"], c)
+    return a, sma(a, 100), (c - np.concatenate([np.full(6, c[0]), c[:-6]])) / a
+
+
 def desk_shock_rebound(K, drop_atr=4.0, hold=12, atr_ratio=1.3):
     """After a shock (fast drop of drop_atr ATRs with ATR already elevated) buy the snap-back, hold `hold` bars.
     This tests the bot's v6 finding: once ATR is elevated the next hours usually chop, not crash further."""
-    c, h, l = K["c"], K["h"], K["l"]
-    a = atr(h, l, c)
-    a100 = sma(a, 100)
-    drop = (c - np.concatenate([np.full(6, c[0]), c[:-6]])) / a
+    c = K["c"]
+    a, a100, drop = _shock_inputs(K)
     pos, held, out = 0.0, 0, np.zeros(len(c))
     for i in range(len(c)):
         if pos:
@@ -185,6 +193,95 @@ DESKS = {
     "shock_rebound": (desk_shock_rebound, grid(drop_atr=[3.0, 4.0, 5.0], hold=[6, 12, 24], atr_ratio=[1.0, 1.3, 1.6]),
                       {"drop_atr": 4.0, "hold": 12, "atr_ratio": 1.3}),
 }
+
+
+# ---------- plain-English status (read-only; same functions and thresholds as the desks above) ----------
+
+def _k(x):
+    return f"{x / 1000:.1f}k" if abs(x) >= 1000 else f"{x:.2f}"
+
+
+def explain(name: str, K: dict, setting: dict | None = None) -> str:
+    """Why `name` is flat (or what it holds) on the latest closed candle in K, using the desk's own rule/params."""
+    fn, _, default = DESKS[name]
+    p = {**default, **(setting or {})}
+    c = K["c"]
+    pos = fn(K, **p)
+    held, prev = pos[-1] > 0, len(pos) > 1 and pos[-2] > 0
+    if held:
+        state = "long" if prev else "enters long now"
+        if name == "volgate_trend":
+            state += f" at {pos[-1]:.0%} size"
+    else:
+        state = "flat"
+    if name in ("trend", "volgate_trend"):
+        ef, es = ema(c, p["fast"] * 6)[-1], ema(c, p["slow"] * 6)[-1]
+        rel = "above" if ef > es else "below"
+        why = f"EMA{p['fast']}d {_k(ef)} {rel} EMA{p['slow']}d {_k(es)}"
+        if not held:
+            why += f"; enters long when EMA{p['fast']}d crosses above"
+    elif name == "pullback":
+        e, r = ema(c, p["trend_d"] * 6)[-1], rsi(c)[-1]
+        up = c[-1] > e
+        why = f"close {_k(c[-1])} {'above' if up else 'below'} EMA{p['trend_d']}d {_k(e)}, RSI {r:.0f}"
+        if held:
+            why += f"; exits on RSI>{p['rsi_out']}, trend loss or ATR stop"
+        else:
+            need = [] if up else [f"close back above EMA{p['trend_d']}d"]
+            if not r < p["rsi_in"]:
+                need.append(f"RSI below {p['rsi_in']}")
+            why += "; needs " + " and ".join(need)
+    elif name == "breakout":
+        hi = np.concatenate([[np.nan], roll_max(c, p["enter_d"] * 6)[:-1]])[-1]
+        lo = np.concatenate([[np.nan], roll_min(c, p["exit_d"] * 6)[:-1]])[-1]
+        if held:
+            why = f"close {_k(c[-1])} above {p['exit_d']}d low {_k(lo)}; exits on a close below it"
+        else:
+            why = (f"close {_k(c[-1])} is {(hi / c[-1] - 1):.1%} below the {p['enter_d']}d closing high {_k(hi)}; "
+                   "enters on a close above it")
+    elif name == "range_revert":
+        m, sd, ax = _range_inputs(K)
+        band = m[-1] - p["z_in"] * sd[-1]
+        if held:
+            why = f"exits at the 20-bar mean {_k(m[-1])} or after {p['hold_max']} bars"
+        else:
+            quiet = ax[-1] < p["adx_max"]
+            why = (f"ADX {ax[-1]:.0f} ({'range' if quiet else 'trending'}, needs <{p['adx_max']}), "
+                   f"close {_k(c[-1])} vs lower band {_k(band)}")
+            why += f"; enters when ADX < {p['adx_max']} and close is below the band"
+    else:  # shock_rebound
+        a, a100, drop = _shock_inputs(K)
+        why = (f"6-bar move {drop[-1]:+.1f} ATR (needs below -{p['drop_atr']:g}), "
+               f"ATR {a[-1] / a100[-1]:.2f}x its 100-bar avg (needs >{p['atr_ratio']:g}x)")
+        if held:
+            why = f"holds {p['hold']} bars after a shock; " + why
+        else:
+            why += "; enters on a sharp drop while volatility is elevated"
+    return f"{state}, {why}"
+
+
+def recent_candles(cfg: Config, symbol: str | None = None) -> dict:
+    """Latest closed 4h candles, fetched the same way live_step does."""
+    raw = Binance(cfg.binance_base)._get("/api/v3/klines", symbol=symbol or cfg.symbol, interval="4h", limit=1000)
+    now = int(time.time() * 1000)
+    A = np.array([[k[0], *map(float, k[1:6])] for k in raw if k[6] < now])
+    return {"t": A[:, 0].astype(np.int64), "o": A[:, 1], "h": A[:, 2], "l": A[:, 3], "c": A[:, 4], "v": A[:, 5]}
+
+
+def status_section(desk_state: dict, K: dict) -> list[str]:
+    """Markdown lines for the nightly report: one line per desk."""
+    latest = int(K["t"][-1])
+    fmt = lambda ms: time.strftime("%Y-%m-%d %H:%M", time.gmtime(ms / 1000)) + "Z"
+    lines = ["## Swing desks", f"Latest closed 4h candle {fmt(latest)}, BTC {K['c'][-1]:,.0f}.", ""]
+    for name in DESKS:
+        s = desk_state.get(name)
+        if not s:
+            lines.append(f"- **{name}**: no paper state yet")
+            continue
+        stale = " **STALE**" if latest - s["last_t"] > 2 * BAR_MS else ""
+        lines.append(f"- **{name}**: value {s['value']:,.2f}, exposure {s['exposure']:.0%}, entries {s['entries']}, "
+                     f"updated {fmt(s['last_t'])}{stale}. {explain(name, K, s.get('setting'))}")
+    return lines
 
 
 # ---------- data ----------
