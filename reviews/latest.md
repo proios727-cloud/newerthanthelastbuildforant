@@ -1,16 +1,16 @@
-# Review 2026-11-29  (BTCUSDT 15m, last 168h)
+# Review 2026-11-30  (BTCUSDT 15m, last 168h)
 
-- Log integrity: OK (2469 records); 3 fork(s) from concurrent writes at line(s) 1322, 1445, 1567, nothing missing
+- Log integrity: OK (2584 records); 3 fork(s) from concurrent writes at line(s) 1322, 1445, 1567, nothing missing
 - Drex errors: none
 - Paper P&L (closed): -19.96 over 1 trades, win rate 0%
 
 ## Regime calls vs realized (next 12 candles)
-Scored 638; accuracy 60.0%; mean Brier 0.622 (lower is better, 0.667 = uniform)
+Scored 659; accuracy 58.6%; mean Brier 0.621 (lower is better, 0.667 = uniform)
 
 | called \ actual | TRENDING | CHOPPY | PANIC |
 |---|---|---|---|
-| TRENDING | 12 | 37 | 6 |
-| CHOPPY | 135 | 371 | 73 |
+| TRENDING | 19 | 48 | 7 |
+| CHOPPY | 141 | 367 | 73 |
 | PANIC | 1 | 3 | 0 |
 
 ## TAKE / SKIP replay (resolved signals)
@@ -22,7 +22,7 @@ Scored 638; accuracy 60.0%; mean Brier 0.622 (lower is better, 0.667 = uniform)
 ## TAKE threshold sweep
 | p ≥ | n | avg R | total R |
 |---|---|---|---|
-| 0.40 | 1 | -1.0 | -1.0 |
+| 0.40 | 2 | -1.0 | -2.0 |
 | 0.45 | 1 | -1.0 | -1.0 |
 | 0.50 | 0 | — | 0 |
 | 0.55 | 0 | — | 0 |
@@ -42,4 +42,14 @@ Scored 638; accuracy 60.0%; mean Brier 0.622 (lower is better, 0.667 = uniform)
 ## Threshold changes: none (current take 0.65, regime 0.6)
 
 ## Question version in use: 7
-Worst regime misses written to review-2026-11-29-packet.json for question rewriting.
+Worst regime misses written to review-2026-11-30-packet.json for question rewriting.
+
+## Swing desks
+Latest closed 4h candle 2026-11-29 20:00Z, BTC 60,013.
+
+- **trend**: value 10,000.00, exposure 0%, entries 0, updated 2026-11-29 20:00Z. flat, EMA20d 64.1k below EMA50d 70.4k; enters long when EMA20d crosses above
+- **volgate_trend**: value 10,000.00, exposure 0%, entries 0, updated 2026-11-29 20:00Z. flat, EMA20d 64.1k below EMA50d 70.4k; enters long when EMA20d crosses above
+- **pullback**: value 10,000.00, exposure 0%, entries 0, updated 2026-11-29 20:00Z. flat, close 60.0k below EMA50d 70.4k, RSI 54; needs close back above EMA50d and RSI below 35
+- **breakout**: value 10,000.00, exposure 0%, entries 0, updated 2026-11-29 20:00Z. flat, close 60.0k is 25.6% below the 20d closing high 75.4k; enters on a close above it
+- **range_revert**: value 10,000.00, exposure 0%, entries 0, updated 2026-11-29 20:00Z. flat, ADX 26 (trending, needs <20), close 60.0k vs lower band 58.5k; enters when ADX < 20 and close is below the band
+- **shock_rebound**: value 10,000.00, exposure 0%, entries 0, updated 2026-11-29 20:00Z. flat, 6-bar move +0.6 ATR (needs below -4), ATR 0.80x its 100-bar avg (needs >1.3x); enters on a sharp drop while volatility is elevated
