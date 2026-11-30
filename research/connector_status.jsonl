@@ -1,2 +1,3 @@
 {"date": "2026-11-25", "run": "premium", "robinhood": "offline", "fallback": null, "note": "Alpha Vantage daily quota (25) exhausted; no fallback board built"}
 {"date": "2026-11-27", "run": "premium", "robinhood": "offline", "fallback": null, "note": "Alpha Vantage refused first call (daily limit reached before this run); no fallback board built"}
+{"date": "2026-11-30", "run": "premium", "robinhood": "offline", "fallback": "research/fallback/2026-11-30/flow_board.csv"}
