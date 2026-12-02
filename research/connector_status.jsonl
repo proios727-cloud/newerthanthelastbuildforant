@@ -2,3 +2,4 @@
 {"date": "2026-11-27", "run": "premium", "robinhood": "offline", "fallback": null, "note": "Alpha Vantage refused first call (daily limit reached before this run); no fallback board built"}
 {"date": "2026-11-30", "run": "premium", "robinhood": "offline", "fallback": "research/fallback/2026-11-30/flow_board.csv"}
 {"date": "2026-12-01", "run": "premium", "robinhood": "offline", "fallback": null, "note": "Alpha Vantage daily limit already reached before this run; TradingView sign-in refused; no fallback board built"}
+{"date": "2026-12-02", "run": "premium", "robinhood": "offline", "fallback": "research/fallback/2026-12-02/flow_board.csv"}
