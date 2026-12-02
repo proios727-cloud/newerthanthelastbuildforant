@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T00:44:12Z",
+  "as_of": "2026-12-02T00:43:05Z",
   "series": [
     "KXBTC15M",
     "KXETH15M"
@@ -7,36 +7,36 @@
   "mode": "PAPER",
   "rows": [
     {
-      "ticker": "KXBTC15M-26NOV301945-45",
-      "close_time": "2026-12-01T00:45:00Z",
-      "yes_ask": null,
-      "no_ask": 0.1,
-      "cost_c": null,
-      "fees_c": null,
-      "edge_c": null,
-      "spread_c": null,
-      "depth": null,
+      "ticker": "KXBTC15M-26DEC011945-45",
+      "close_time": "2026-12-02T00:45:00Z",
+      "yes_ask": 0.4,
+      "no_ask": 99.7,
+      "cost_c": 100.1,
+      "fees_c": 2,
+      "edge_c": -2.1,
+      "spread_c": 0.1,
+      "depth": 497.3,
       "lock": false
     },
     {
-      "ticker": "KXETH15M-26NOV301945-45",
-      "close_time": "2026-12-01T00:45:00Z",
-      "yes_ask": null,
-      "no_ask": 0.1,
-      "cost_c": null,
-      "fees_c": null,
-      "edge_c": null,
-      "spread_c": null,
-      "depth": null,
+      "ticker": "KXETH15M-26DEC011945-45",
+      "close_time": "2026-12-02T00:45:00Z",
+      "yes_ask": 0.7,
+      "no_ask": 99.4,
+      "cost_c": 100.1,
+      "fees_c": 2,
+      "edge_c": -2.1,
+      "spread_c": 0.1,
+      "depth": 310.0,
       "lock": false
     }
   ],
   "summary": {
     "markets": 2,
-    "priced": 0,
+    "priced": 2,
     "locks": 0,
-    "best_edge_c": null,
+    "best_edge_c": -2.1,
     "min_edge_c": 1,
-    "message": "No priced markets (empty or one-sided books)"
+    "message": "No fee-net edge: best KXBTC15M-26DEC011945-45 at -2.10c/contract after fees"
   }
 }
