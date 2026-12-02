@@ -1,31 +1,35 @@
-# Rotation decision: 2026-11-02
+# Rotation decision: 2026-12-01
 
 Rule: 60-session momentum, top 3 with positive momentum, equal weight. Paper only: nothing here has been sent.
 
-**Hold: XLE, XLP, XLV**
+**Hold: XLP, XLV, XLY**
+Changes vs 2026-11-02: sell XLE; buy XLY
 
 | Rank | Fund | Momentum | Held |
 |---|---|---|---|
-| 1 | XLE | +14.4% | ✓ |
-| 2 | XLV | +13.8% | ✓ |
-| 3 | XLP | +7.0% | ✓ |
-| 4 | XLB | +5.2% |  |
-| 5 | XLF | +0.3% |  |
-| 6 | XLY | -0.0% |  |
+| 1 | XLP | +6.5% | ✓ |
+| 2 | XLV | +6.0% | ✓ |
+| 3 | XLY | +4.1% | ✓ |
+| 4 | XLU | +3.9% |  |
+| 5 | XLC | -0.5% |  |
+| 6 | XLRE | -1.2% |  |
 
 ## Paper tickets (5% of 100,000 NAV each)
 
-- BUY 74 XLE limit 67.59 (close 67.25)
-- BUY 55 XLP limit 91.28 (close 90.83)
-- BUY 27 XLV limit 185.52 (close 184.60)
+- SELL 74 XLE limit 62.77 (close 63.09)
+- BUY 41 XLY limit 122.02 (close 121.41)
 
 ## Defensive variant (cash below the basket's 200-session average)
 
-Hold: XLE, XLP, XLV · basket +0.9% vs its average
+Hold: cash · basket -0.7% vs its average
+
+## Variant A (120-session momentum, top 3): paper comparison only
+
+Hold: XLF, XLP, XLV. Not on the book (research/rotation-variants/VERDICT.md).
 
 ## Market regime flag (SPY vs its 10-month average)
 
-Above: hold as of 2026-11-30; now +0.1% vs the average. Information only: not on the book (research/trend-overlay/VERDICT.md).
+Above: hold as of 2026-11-30; now +0.2% vs the average. Information only: not on the book (research/trend-overlay/VERDICT.md).
 
 ## Forward record (live log)
 

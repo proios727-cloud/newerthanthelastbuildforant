@@ -1,21 +1,21 @@
 {
   "ok": true,
-  "today": "2026-11-30",
+  "today": "2026-12-01",
   "problems": [],
   "data": {
     "/tmp/chart-feed/data/chart-forward/data": {
       "files": 8,
-      "newest_bar": "2026-11-30",
-      "oldest_last_bar": "2026-11-30",
+      "newest_bar": "2026-12-01",
+      "oldest_last_bar": "2026-12-01",
       "weekdays_behind": 0
     },
     "/tmp/chart-feed/data/chart-forward/etf": {
       "files": 13,
-      "newest_bar": "2026-11-30",
-      "oldest_last_bar": "2026-11-30",
+      "newest_bar": "2026-12-01",
+      "oldest_last_bar": "2026-12-01",
       "weekdays_behind": 0
     }
   },
   "next_rotation_decision": "2026-12-01",
-  "days_to_decision": 1
+  "days_to_decision": 0
 }
