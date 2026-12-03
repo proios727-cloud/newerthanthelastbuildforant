@@ -1,8 +1,6 @@
 {
   "decisions_logged": 2,
-  "waiting_for_first_fill": [
-    "2026-12-01"
-  ],
+  "waiting_for_first_fill": [],
   "periods": [
     {
       "decided": "2026-11-02",
@@ -13,7 +11,7 @@
         "XLP",
         "XLV"
       ],
-      "complete": false,
+      "complete": true,
       "rule": -0.02066,
       "basket": -0.00988,
       "excess": -0.01078,
@@ -21,15 +19,33 @@
       "rule_net": -0.02096,
       "basket_net": -0.01018,
       "excess_net": -0.01078
+    },
+    {
+      "decided": "2026-12-01",
+      "from": "2026-12-02",
+      "to": "2026-12-02",
+      "picks": [
+        "XLP",
+        "XLV",
+        "XLY"
+      ],
+      "complete": false,
+      "rule": 0.00575,
+      "basket": 0.00265,
+      "excess": 0.0031,
+      "traded": 0.6667,
+      "rule_net": 0.00555,
+      "basket_net": 0.00265,
+      "excess_net": 0.0029
     }
   ],
-  "completed_periods": 0,
+  "completed_periods": 1,
   "months_beat_basket": 0,
   "cost_bps_per_side": 3.0,
   "cumulative": {
-    "rule": -0.02066,
-    "basket": -0.00988,
-    "rule_net": -0.02096,
-    "basket_net": -0.01018
+    "rule": -0.01503,
+    "basket": -0.00726,
+    "rule_net": -0.01553,
+    "basket_net": -0.00756
   }
 }
