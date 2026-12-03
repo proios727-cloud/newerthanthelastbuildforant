@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-03T00:42:03Z",
+  "series": [
+    "KXBTC15M",
+    "KXETH15M"
+  ],
+  "mode": "PAPER",
+  "rows": [
+    {
+      "ticker": "KXETH15M-26DEC021945-45",
+      "close_time": "2026-12-03T00:45:00Z",
+      "yes_ask": 88.0,
+      "no_ask": 14.0,
+      "cost_c": 102.0,
+      "fees_c": 2,
+      "edge_c": -4.0,
+      "spread_c": 2.0,
+      "depth": 316.11,
+      "lock": false
+    },
+    {
+      "ticker": "KXBTC15M-26DEC021945-45",
+      "close_time": "2026-12-03T00:45:00Z",
+      "yes_ask": 75.0,
+      "no_ask": 26.0,
+      "cost_c": 101.0,
+      "fees_c": 4,
+      "edge_c": -5.0,
+      "spread_c": 1.0,
+      "depth": 185.24,
+      "lock": false
+    }
+  ],
+  "summary": {
+    "markets": 2,
+    "priced": 2,
+    "locks": 0,
+    "best_edge_c": -4.0,
+    "min_edge_c": 1,
+    "message": "No fee-net edge: best KXETH15M-26DEC021945-45 at -4.00c/contract after fees"
+  }
+}
