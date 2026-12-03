@@ -1,0 +1,4 @@
+rank,ticker,source,lean,call_avg,put_avg,call_active,put_active,close,change_pct,day_low,day_high,above_low_pct,top_contracts,data_date
+1,NVDA,fallback,calls,1.03,0.51,51,36,152.59,,,,,2026-12-14 135C 50x; 2026-12-07 146C 17x; 2026-12-09 143C 9x; 2026-12-07 136C 7x; 2026-12-07 147C 7x,2026-12-03
+2,TSLA,fallback,mixed,0.37,0.55,36,49,400.0,,,,,2026-12-09 437.5P 52x; 2026-12-31 440C 17x; 2026-12-07 355C 8x; 2026-12-09 440C 7x; 2026-12-04 425P 7x,2026-12-03
+3,MU,fallback,puts,0.05,0.47,3,62,646.95,,,,,2026-12-07 710P 28x; 2026-12-14 620P 12x; 2026-12-09 705P 11x; 2026-12-09 715P 9x; 2026-12-07 705P 8x,2026-12-03
