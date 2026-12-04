@@ -23,16 +23,16 @@
     {
       "decided": "2026-12-01",
       "from": "2026-12-02",
-      "to": "2026-12-02",
+      "to": "2026-12-03",
       "picks": [],
       "complete": false,
       "rule": 0.0,
-      "basket": 0.00265,
-      "excess": -0.00265,
+      "basket": 0.00383,
+      "excess": -0.00383,
       "traded": 1.0,
       "rule_net": -0.0003,
-      "basket_net": 0.00265,
-      "excess_net": -0.00295
+      "basket_net": 0.00383,
+      "excess_net": -0.00413
     }
   ],
   "completed_periods": 1,
@@ -40,8 +40,8 @@
   "cost_bps_per_side": 3.0,
   "cumulative": {
     "rule": -0.02066,
-    "basket": -0.00726,
+    "basket": -0.00609,
     "rule_net": -0.02125,
-    "basket_net": -0.00756
+    "basket_net": -0.00639
   }
 }

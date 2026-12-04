@@ -33,7 +33,7 @@ Above: hold as of 2026-11-30; now +0.2% vs the average. Information only: not on
 
 ## Forward record (live log)
 
-1 completed months, ahead of the basket in 0. Cumulative -1.5% vs basket -0.7% (before costs, price only).
+1 completed months, ahead of the basket in 0. Cumulative -1.9% vs basket -0.6% (before costs, price only).
 
 _Long-history context (2004-2026, weekly, total return): the rule trailed the equal-weight basket by about 1 point a year but roughly halved the worst drawdown, mostly in 2008. Treat it as a risk reducer, not a return edge. See docs/rotation-sleeve.md._
 

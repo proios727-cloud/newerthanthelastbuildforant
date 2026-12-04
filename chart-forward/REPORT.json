@@ -1,6 +1,6 @@
 {
-  "scans_logged": 22,
-  "signals_waiting_for_next_bar": 11,
+  "scans_logged": 23,
+  "signals_waiting_for_next_bar": 12,
   "by_strategy": {
     "bollinger_revert": {
       "1d": {
@@ -9,38 +9,38 @@
         "hit_rate": 0.6
       },
       "5d": {
-        "n": 62,
-        "mean": 0.0041,
-        "hit_rate": 0.516
+        "n": 66,
+        "mean": 0.00755,
+        "hit_rate": 0.545
       },
       "10d": {
-        "n": 44,
-        "mean": -0.04711,
-        "hit_rate": 0.227
+        "n": 46,
+        "mean": -0.04537,
+        "hit_rate": 0.239
       }
     },
     "donchian_breakout": {
       "1d": {
-        "n": 34,
-        "mean": -0.01254,
-        "hit_rate": 0.441
+        "n": 36,
+        "mean": -0.01174,
+        "hit_rate": 0.444
       },
       "5d": {
-        "n": 29,
-        "mean": -0.04575,
-        "hit_rate": 0.241
+        "n": 30,
+        "mean": -0.04528,
+        "hit_rate": 0.233
       },
       "10d": {
-        "n": 22,
-        "mean": -0.05656,
-        "hit_rate": 0.182
+        "n": 24,
+        "mean": -0.05654,
+        "hit_rate": 0.167
       }
     },
     "macd_trend": {
       "1d": {
-        "n": 29,
-        "mean": -0.00708,
-        "hit_rate": 0.414
+        "n": 31,
+        "mean": -0.00604,
+        "hit_rate": 0.452
       },
       "5d": {
         "n": 22,
@@ -48,16 +48,16 @@
         "hit_rate": 0.227
       },
       "10d": {
-        "n": 21,
-        "mean": -0.05219,
-        "hit_rate": 0.19
+        "n": 22,
+        "mean": -0.0506,
+        "hit_rate": 0.182
       }
     },
     "momentum_rotation": {
       "1d": {
-        "n": 16,
-        "mean": -0.00128,
-        "hit_rate": 0.438
+        "n": 17,
+        "mean": -0.00055,
+        "hit_rate": 0.471
       },
       "5d": {
         "n": 15,
@@ -65,9 +65,9 @@
         "hit_rate": 0.6
       },
       "10d": {
-        "n": 12,
-        "mean": 0.00214,
-        "hit_rate": 0.5
+        "n": 13,
+        "mean": 0.00066,
+        "hit_rate": 0.462
       }
     },
     "momentum_rotation (candidate)": {
@@ -77,9 +77,9 @@
         "hit_rate": 0.8
       },
       "5d": {
-        "n": 2,
-        "mean": 0.00524,
-        "hit_rate": 0.5
+        "n": 3,
+        "mean": -0.00708,
+        "hit_rate": 0.333
       },
       "10d": {
         "n": 0,
@@ -106,36 +106,36 @@
     },
     "rsi_revert": {
       "1d": {
-        "n": 102,
-        "mean": -0.00575,
-        "hit_rate": 0.49
+        "n": 107,
+        "mean": -0.00443,
+        "hit_rate": 0.514
       },
       "5d": {
-        "n": 82,
-        "mean": -0.02001,
-        "hit_rate": 0.378
+        "n": 87,
+        "mean": -0.01616,
+        "hit_rate": 0.402
       },
       "10d": {
-        "n": 57,
-        "mean": -0.06401,
-        "hit_rate": 0.175
+        "n": 62,
+        "mean": -0.06023,
+        "hit_rate": 0.21
       }
     },
     "sma_cross": {
       "1d": {
-        "n": 46,
-        "mean": -0.00709,
-        "hit_rate": 0.435
+        "n": 47,
+        "mean": -0.0067,
+        "hit_rate": 0.447
       },
       "5d": {
-        "n": 40,
-        "mean": -0.02055,
-        "hit_rate": 0.35
+        "n": 41,
+        "mean": -0.02082,
+        "hit_rate": 0.341
       },
       "10d": {
-        "n": 34,
-        "mean": -0.02269,
-        "hit_rate": 0.235
+        "n": 36,
+        "mean": -0.02456,
+        "hit_rate": 0.222
       }
     }
   }
