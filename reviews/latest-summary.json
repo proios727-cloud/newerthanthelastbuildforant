@@ -1,1 +1,1 @@
-{"day": "2026-12-09", "closed_trades": 0, "pnl": 0, "win_rate": null, "regime_scored": 659, "regime_accuracy": 0.561, "brier": 0.604, "take_n": 0, "take_avg_r": null, "skip_n": 30, "skip_avg_r": -0.22, "tuned": {}, "drex_errors": 0, "log_ok": true}
+{"day": "2026-12-10", "closed_trades": 0, "pnl": 0, "win_rate": null, "regime_scored": 659, "regime_accuracy": 0.563, "brier": 0.605, "take_n": 0, "take_avg_r": null, "skip_n": 34, "skip_avg_r": 0.03, "tuned": {}, "drex_errors": 0, "log_ok": true}
