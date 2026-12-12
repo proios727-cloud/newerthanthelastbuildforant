@@ -487,60 +487,6 @@
       }
     },
     {
-      "candle_t": 1796400000000,
-      "called": "CHOPPY",
-      "p": 0.8707356680003914,
-      "actual": "TRENDING",
-      "q_version": 7,
-      "snapshot": "1796400000000.png",
-      "candle": {
-        "close": 51370.96,
-        "ret_1": 0.44,
-        "ret_12": -1.005,
-        "ret_48": -0.946,
-        "atr": 557.92,
-        "atr_pct": 1.086,
-        "atr_ratio_vs_100": 0.874,
-        "realized_vol_24_pct": 0.833,
-        "adx14": 22.62,
-        "rsi14": 47.94,
-        "ema20": 51470.25,
-        "ema50": 51678.75,
-        "ema20_slope_pct": -0.379,
-        "bb_mid": 51613.0,
-        "bb_upper": 52586.12,
-        "bb_lower": 50639.89,
-        "bb_width_pct": 3.771,
-        "vol_ratio_vs_50": 0.407,
-        "taker_buy_share": 0.536,
-        "range_pct_last": 0.654,
-        "drawdown_from_48h_high_pct": -2.637
-      },
-      "book": {
-        "best_bid": 51379.2,
-        "best_ask": 51379.21,
-        "mid": 51379.21,
-        "spread_bps": 0.002,
-        "bid_btc_0.1pct": 33.287,
-        "ask_btc_0.1pct": 28.283,
-        "imbalance_0.1pct": 0.081,
-        "bid_btc_0.5pct": 118.484,
-        "ask_btc_0.5pct": 103.545,
-        "imbalance_0.5pct": 0.067,
-        "bid_btc_1.0pct": 142.143,
-        "ask_btc_1.0pct": 148.273,
-        "imbalance_1.0pct": -0.021,
-        "largest_bid_wall": {
-          "price": 50000.0,
-          "btc": 672.545
-        },
-        "largest_ask_wall": {
-          "price": 53125.0,
-          "btc": 80.062
-        }
-      }
-    },
-    {
       "candle_t": 1796832900000,
       "called": "CHOPPY",
       "p": 0.8683030411235308,
@@ -809,32 +755,64 @@
           "btc": 64.57
         }
       }
+    },
+    {
+      "candle_t": 1796885100000,
+      "called": "CHOPPY",
+      "p": 0.8577088192548051,
+      "actual": "TRENDING",
+      "q_version": 7,
+      "snapshot": "1796885100000.png",
+      "candle": {
+        "close": 48840.14,
+        "ret_1": 0.178,
+        "ret_12": -0.114,
+        "ret_48": -4.169,
+        "atr": 194.49,
+        "atr_pct": 0.398,
+        "atr_ratio_vs_100": 0.605,
+        "realized_vol_24_pct": 0.258,
+        "adx14": 29.68,
+        "rsi14": 50.52,
+        "ema20": 48939.68,
+        "ema50": 49273.56,
+        "ema20_slope_pct": -0.264,
+        "bb_mid": 48850.67,
+        "bb_upper": 49125.44,
+        "bb_lower": 48575.9,
+        "bb_width_pct": 1.125,
+        "vol_ratio_vs_50": 0.446,
+        "taker_buy_share": 0.428,
+        "range_pct_last": 0.246,
+        "drawdown_from_48h_high_pct": -4.083
+      },
+      "book": {
+        "best_bid": 48827.29,
+        "best_ask": 48827.3,
+        "mid": 48827.29,
+        "spread_bps": 0.002,
+        "bid_btc_0.1pct": 48.582,
+        "ask_btc_0.1pct": 34.106,
+        "imbalance_0.1pct": 0.175,
+        "bid_btc_0.5pct": 149.704,
+        "ask_btc_0.5pct": 157.793,
+        "imbalance_0.5pct": -0.026,
+        "bid_btc_1.0pct": 270.862,
+        "ask_btc_1.0pct": 189.595,
+        "imbalance_1.0pct": 0.176,
+        "largest_bid_wall": {
+          "price": 48000.0,
+          "btc": 61.662
+        },
+        "largest_ask_wall": {
+          "price": 50000.0,
+          "btc": 15.729
+        }
+      }
     }
   ],
   "takes_that_stopped": [],
   "skips_that_would_have_won": [
-    {
-      "trade_id": "e293d0fab0f3",
-      "take_p": 0.1769371383469444,
-      "regime_p": 0.6356534957885742,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "WAIT",
-      "outcome": "TARGET",
-      "r": 1.214195684012635,
-      "book_control": "BALANCED"
-    },
-    {
-      "trade_id": "b0cdcdfada67",
-      "take_p": 0.26998803824150674,
-      "regime_p": 0.6327034736766893,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "LIMIT",
-      "outcome": "TARGET",
-      "r": 1.5460550061496727,
-      "book_control": "BUYERS"
-    },
     {
       "trade_id": "869d2d3cf0e2",
       "take_p": 0.27899134159088135,
@@ -977,21 +955,43 @@
       "outcome": "TARGET",
       "r": 2.212473938114797,
       "book_control": "BUYERS"
+    },
+    {
+      "trade_id": "723f4c1d8d13",
+      "take_p": 0.22780494731374007,
+      "regime_p": 0.6656292130472452,
+      "playbook": "mean_reversion",
+      "decision": "SKIP",
+      "entry": "LIMIT",
+      "outcome": "TARGET",
+      "r": 2.1199208531568563,
+      "book_control": "BUYERS"
+    },
+    {
+      "trade_id": "f4c785a9026d",
+      "take_p": 0.2525404468935861,
+      "regime_p": 0.7463075033770129,
+      "playbook": "mean_reversion",
+      "decision": "SKIP",
+      "entry": "WAIT",
+      "outcome": "TARGET",
+      "r": 1.2564785626047372,
+      "book_control": "BALANCED"
     }
   ],
   "confusion": {
     "CHOPPY": {
-      "CHOPPY": 354,
-      "TRENDING": 167,
+      "CHOPPY": 360,
+      "TRENDING": 145,
       "PANIC": 52
     },
     "TRENDING": {
-      "CHOPPY": 45,
-      "PANIC": 9,
-      "TRENDING": 29
+      "CHOPPY": 65,
+      "TRENDING": 28,
+      "PANIC": 7
     },
     "PANIC": {
-      "CHOPPY": 3
+      "CHOPPY": 2
     }
   }
 }
