@@ -109,6 +109,60 @@
       }
     },
     {
+      "candle_t": 1797973200000,
+      "called": "CHOPPY",
+      "p": 0.9460803725409452,
+      "actual": "PANIC",
+      "q_version": 7,
+      "snapshot": "1797973200000.png",
+      "candle": {
+        "close": 47464.15,
+        "ret_1": 0.867,
+        "ret_12": 5.241,
+        "ret_48": 4.109,
+        "atr": 419.84,
+        "atr_pct": 0.885,
+        "atr_ratio_vs_100": 2.139,
+        "realized_vol_24_pct": 0.586,
+        "adx14": 51.65,
+        "rsi14": 93.88,
+        "ema20": 45860.81,
+        "ema50": 45544.61,
+        "ema20_slope_pct": 1.276,
+        "bb_mid": 45594.56,
+        "bb_upper": 47020.35,
+        "bb_lower": 44168.77,
+        "bb_width_pct": 6.254,
+        "vol_ratio_vs_50": 3.468,
+        "taker_buy_share": 0.595,
+        "range_pct_last": 1.491,
+        "drawdown_from_48h_high_pct": -0.228
+      },
+      "book": {
+        "best_bid": 47464.5,
+        "best_ask": 47464.51,
+        "mid": 47464.51,
+        "spread_bps": 0.002,
+        "bid_btc_0.1pct": 63.116,
+        "ask_btc_0.1pct": 50.034,
+        "imbalance_0.1pct": 0.116,
+        "bid_btc_0.5pct": 227.472,
+        "ask_btc_0.5pct": 279.71,
+        "imbalance_0.5pct": -0.103,
+        "bid_btc_1.0pct": 244.112,
+        "ask_btc_1.0pct": 359.305,
+        "imbalance_1.0pct": -0.191,
+        "largest_bid_wall": {
+          "price": 47263.73,
+          "btc": 8.959
+        },
+        "largest_ask_wall": {
+          "price": 48000.0,
+          "btc": 43.22
+        }
+      }
+    },
+    {
       "candle_t": 1797970500000,
       "called": "CHOPPY",
       "p": 0.939254049107191,
@@ -217,6 +271,60 @@
       }
     },
     {
+      "candle_t": 1797980400000,
+      "called": "CHOPPY",
+      "p": 0.9351791778100027,
+      "actual": "TRENDING",
+      "q_version": 7,
+      "snapshot": "1797980400000.png",
+      "candle": {
+        "close": 48499.24,
+        "ret_1": -0.526,
+        "ret_12": 6.506,
+        "ret_48": 6.214,
+        "atr": 567.13,
+        "atr_pct": 1.169,
+        "atr_ratio_vs_100": 2.519,
+        "realized_vol_24_pct": 0.63,
+        "adx14": 73.57,
+        "rsi14": 74.97,
+        "ema20": 47250.32,
+        "ema50": 46311.42,
+        "ema20_slope_pct": 1.872,
+        "bb_mid": 46845.23,
+        "bb_upper": 49595.36,
+        "bb_lower": 44095.11,
+        "bb_width_pct": 11.741,
+        "vol_ratio_vs_50": 1.72,
+        "taker_buy_share": 0.522,
+        "range_pct_last": 0.927,
+        "drawdown_from_48h_high_pct": -2.196
+      },
+      "book": {
+        "best_bid": 48542.37,
+        "best_ask": 48542.38,
+        "mid": 48542.38,
+        "spread_bps": 0.002,
+        "bid_btc_0.1pct": 49.79,
+        "ask_btc_0.1pct": 74.348,
+        "imbalance_0.1pct": -0.198,
+        "bid_btc_0.5pct": 181.541,
+        "ask_btc_0.5pct": 222.385,
+        "imbalance_0.5pct": -0.101,
+        "bid_btc_1.0pct": 202.838,
+        "ask_btc_1.0pct": 248.549,
+        "imbalance_1.0pct": -0.101,
+        "largest_bid_wall": {
+          "price": 47288.0,
+          "btc": 150.0
+        },
+        "largest_ask_wall": {
+          "price": 49888.0,
+          "btc": 157.18
+        }
+      }
+    },
+    {
       "candle_t": 1797771600000,
       "called": "CHOPPY",
       "p": 0.9340245688929238,
@@ -267,6 +375,114 @@
         "largest_ask_wall": {
           "price": 48000.0,
           "btc": 32.882
+        }
+      }
+    },
+    {
+      "candle_t": 1797976800000,
+      "called": "CHOPPY",
+      "p": 0.9292301820104135,
+      "actual": "TRENDING",
+      "q_version": 7,
+      "snapshot": "1797976800000.png",
+      "candle": {
+        "close": 48645.1,
+        "ret_1": 1.246,
+        "ret_12": 7.317,
+        "ret_48": 6.927,
+        "atr": 523.55,
+        "atr_pct": 1.076,
+        "atr_ratio_vs_100": 2.513,
+        "realized_vol_24_pct": 0.602,
+        "adx14": 70.08,
+        "rsi14": 95.1,
+        "ema20": 46597.57,
+        "ema50": 45918.36,
+        "ema20_slope_pct": 1.982,
+        "bb_mid": 46139.52,
+        "bb_upper": 48535.46,
+        "bb_lower": 43743.59,
+        "bb_width_pct": 10.386,
+        "vol_ratio_vs_50": 2.694,
+        "taker_buy_share": 0.617,
+        "range_pct_last": 1.801,
+        "drawdown_from_48h_high_pct": -0.395
+      },
+      "book": {
+        "best_bid": 48604.84,
+        "best_ask": 48604.85,
+        "mid": 48604.85,
+        "spread_bps": 0.002,
+        "bid_btc_0.1pct": 30.243,
+        "ask_btc_0.1pct": 57.441,
+        "imbalance_0.1pct": -0.31,
+        "bid_btc_0.5pct": 172.226,
+        "ask_btc_0.5pct": 242.913,
+        "imbalance_0.5pct": -0.17,
+        "bid_btc_1.0pct": 201.245,
+        "ask_btc_1.0pct": 334.016,
+        "imbalance_1.0pct": -0.248,
+        "largest_bid_wall": {
+          "price": 47617.29,
+          "btc": 50.0
+        },
+        "largest_ask_wall": {
+          "price": 50000.0,
+          "btc": 141.463
+        }
+      }
+    },
+    {
+      "candle_t": 1797979500000,
+      "called": "CHOPPY",
+      "p": 0.9292058892778723,
+      "actual": "TRENDING",
+      "q_version": 7,
+      "snapshot": "1797979500000.png",
+      "candle": {
+        "close": 48754.86,
+        "ret_1": 0.698,
+        "ret_12": 7.034,
+        "ret_48": 6.663,
+        "atr": 585.25,
+        "atr_pct": 1.2,
+        "atr_ratio_vs_100": 2.648,
+        "realized_vol_24_pct": 0.622,
+        "adx14": 74.18,
+        "rsi14": 86.3,
+        "ema20": 47118.85,
+        "ema50": 46222.13,
+        "ema20_slope_pct": 1.973,
+        "bb_mid": 46672.29,
+        "bb_upper": 49419.63,
+        "bb_lower": 43924.96,
+        "bb_width_pct": 11.773,
+        "vol_ratio_vs_50": 1.576,
+        "taker_buy_share": 0.629,
+        "range_pct_last": 0.968,
+        "drawdown_from_48h_high_pct": -1.68
+      },
+      "book": {
+        "best_bid": 48789.61,
+        "best_ask": 48789.62,
+        "mid": 48789.62,
+        "spread_bps": 0.002,
+        "bid_btc_0.1pct": 38.172,
+        "ask_btc_0.1pct": 67.288,
+        "imbalance_0.1pct": -0.276,
+        "bid_btc_0.5pct": 176.824,
+        "ask_btc_0.5pct": 250.185,
+        "imbalance_0.5pct": -0.172,
+        "bid_btc_1.0pct": 197.131,
+        "ask_btc_1.0pct": 292.704,
+        "imbalance_1.0pct": -0.195,
+        "largest_bid_wall": {
+          "price": 47288.0,
+          "btc": 150.0
+        },
+        "largest_ask_wall": {
+          "price": 50000.0,
+          "btc": 141.902
         }
       }
     },
@@ -433,6 +649,60 @@
       }
     },
     {
+      "candle_t": 1797975000000,
+      "called": "CHOPPY",
+      "p": 0.9243713823937934,
+      "actual": "PANIC",
+      "q_version": 7,
+      "snapshot": "1797975000000.png",
+      "candle": {
+        "close": 47743.9,
+        "ret_1": -0.117,
+        "ret_12": 5.257,
+        "ret_48": 5.015,
+        "atr": 457.7,
+        "atr_pct": 0.959,
+        "atr_ratio_vs_100": 2.266,
+        "realized_vol_24_pct": 0.595,
+        "adx14": 61.89,
+        "rsi14": 91.88,
+        "ema20": 46207.25,
+        "ema50": 45715.83,
+        "ema20_slope_pct": 1.727,
+        "bb_mid": 45833.7,
+        "bb_upper": 47752.29,
+        "bb_lower": 43915.1,
+        "bb_width_pct": 8.372,
+        "vol_ratio_vs_50": 2.162,
+        "taker_buy_share": 0.615,
+        "range_pct_last": 0.776,
+        "drawdown_from_48h_high_pct": -0.554
+      },
+      "book": {
+        "best_bid": 47759.99,
+        "best_ask": 47760.0,
+        "mid": 47759.99,
+        "spread_bps": 0.002,
+        "bid_btc_0.1pct": 54.361,
+        "ask_btc_0.1pct": 79.857,
+        "imbalance_0.1pct": -0.19,
+        "bid_btc_0.5pct": 218.264,
+        "ask_btc_0.5pct": 249.179,
+        "imbalance_0.5pct": -0.066,
+        "bid_btc_1.0pct": 239.839,
+        "ask_btc_1.0pct": 302.427,
+        "imbalance_1.0pct": -0.115,
+        "largest_bid_wall": {
+          "price": 47631.27,
+          "btc": 9.231
+        },
+        "largest_ask_wall": {
+          "price": 48500.0,
+          "btc": 34.241
+        }
+      }
+    },
+    {
       "candle_t": 1797698700000,
       "called": "TRENDING",
       "p": 0.9228930318615636,
@@ -487,343 +757,62 @@
       }
     },
     {
-      "candle_t": 1797727500000,
+      "candle_t": 1797977700000,
       "called": "CHOPPY",
-      "p": 0.9194658025224794,
+      "p": 0.9226296698742863,
       "actual": "TRENDING",
       "q_version": 7,
-      "snapshot": "1797727500000.png",
+      "snapshot": "1797977700000.png",
       "candle": {
-        "close": 46979.92,
-        "ret_1": -0.046,
-        "ret_12": -0.503,
-        "ret_48": -0.483,
-        "atr": 127.64,
-        "atr_pct": 0.272,
-        "atr_ratio_vs_100": 0.722,
-        "realized_vol_24_pct": 0.174,
-        "adx14": 23.89,
-        "rsi14": 41.31,
-        "ema20": 47053.43,
-        "ema50": 47037.91,
-        "ema20_slope_pct": -0.105,
-        "bb_mid": 47082.14,
-        "bb_upper": 47289.77,
-        "bb_lower": 46874.5,
-        "bb_width_pct": 0.882,
-        "vol_ratio_vs_50": 0.303,
-        "taker_buy_share": 0.563,
-        "range_pct_last": 0.254,
-        "drawdown_from_48h_high_pct": -0.998
+        "close": 48638.85,
+        "ret_1": -0.013,
+        "ret_12": 7.151,
+        "ret_48": 6.671,
+        "atr": 592.92,
+        "atr_pct": 1.219,
+        "atr_ratio_vs_100": 2.791,
+        "realized_vol_24_pct": 0.605,
+        "adx14": 73.65,
+        "rsi14": 94.79,
+        "ema20": 46791.98,
+        "ema50": 46025.02,
+        "ema20_slope_pct": 2.03,
+        "bb_mid": 46321.06,
+        "bb_upper": 48890.49,
+        "bb_lower": 43751.62,
+        "bb_width_pct": 11.094,
+        "vol_ratio_vs_50": 3.353,
+        "taker_buy_share": 0.532,
+        "range_pct_last": 2.146,
+        "drawdown_from_48h_high_pct": -1.914
       },
       "book": {
-        "best_bid": 46973.35,
-        "best_ask": 46973.36,
-        "mid": 46973.35,
+        "best_bid": 48608.23,
+        "best_ask": 48608.24,
+        "mid": 48608.24,
         "spread_bps": 0.002,
-        "bid_btc_0.1pct": 51.359,
-        "ask_btc_0.1pct": 44.622,
-        "imbalance_0.1pct": 0.07,
-        "bid_btc_0.5pct": 217.323,
-        "ask_btc_0.5pct": 227.837,
-        "imbalance_0.5pct": -0.024,
-        "bid_btc_1.0pct": 254.017,
-        "ask_btc_1.0pct": 279.141,
-        "imbalance_1.0pct": -0.047,
+        "bid_btc_0.1pct": 14.203,
+        "ask_btc_0.1pct": 77.626,
+        "imbalance_0.1pct": -0.691,
+        "bid_btc_0.5pct": 76.895,
+        "ask_btc_0.5pct": 334.999,
+        "imbalance_0.5pct": -0.627,
+        "bid_btc_1.0pct": 105.637,
+        "ask_btc_1.0pct": 352.731,
+        "imbalance_1.0pct": -0.539,
         "largest_bid_wall": {
-          "price": 45700.0,
-          "btc": 152.262
+          "price": 47617.29,
+          "btc": 50.0
         },
         "largest_ask_wall": {
-          "price": 48000.0,
-          "btc": 34.937
-        }
-      }
-    },
-    {
-      "candle_t": 1797696000000,
-      "called": "TRENDING",
-      "p": 0.9154097557214429,
-      "actual": "PANIC",
-      "q_version": 7,
-      "snapshot": "1797696000000.png",
-      "candle": {
-        "close": 47192.47,
-        "ret_1": -0.118,
-        "ret_12": -0.183,
-        "ret_48": 0.36,
-        "atr": 129.79,
-        "atr_pct": 0.275,
-        "atr_ratio_vs_100": 0.558,
-        "realized_vol_24_pct": 0.155,
-        "adx14": 20.69,
-        "rsi14": 40.58,
-        "ema20": 47246.37,
-        "ema50": 47032.22,
-        "ema20_slope_pct": 0.074,
-        "bb_mid": 47258.52,
-        "bb_upper": 47406.19,
-        "bb_lower": 47110.84,
-        "bb_width_pct": 0.625,
-        "vol_ratio_vs_50": 1.126,
-        "taker_buy_share": 0.313,
-        "range_pct_last": 0.235,
-        "drawdown_from_48h_high_pct": -0.601
-      },
-      "book": {
-        "best_bid": 47182.95,
-        "best_ask": 47182.96,
-        "mid": 47182.96,
-        "spread_bps": 0.002,
-        "bid_btc_0.1pct": 75.577,
-        "ask_btc_0.1pct": 68.12,
-        "imbalance_0.1pct": 0.052,
-        "bid_btc_0.5pct": 264.532,
-        "ask_btc_0.5pct": 354.085,
-        "imbalance_0.5pct": -0.145,
-        "bid_btc_1.0pct": 289.05,
-        "ask_btc_1.0pct": 436.001,
-        "imbalance_1.0pct": -0.203,
-        "largest_bid_wall": {
-          "price": 45888.0,
-          "btc": 150.419
-        },
-        "largest_ask_wall": {
-          "price": 48200.0,
-          "btc": 109.111
-        }
-      }
-    },
-    {
-      "candle_t": 1797798600000,
-      "called": "CHOPPY",
-      "p": 0.9144359213962482,
-      "actual": "PANIC",
-      "q_version": 7,
-      "snapshot": "1797798600000.png",
-      "candle": {
-        "close": 46768.61,
-        "ret_1": -0.157,
-        "ret_12": -0.091,
-        "ret_48": 0.447,
-        "atr": 130.85,
-        "atr_pct": 0.28,
-        "atr_ratio_vs_100": 0.785,
-        "realized_vol_24_pct": 0.164,
-        "adx14": 24.93,
-        "rsi14": 44.96,
-        "ema20": 46769.03,
-        "ema50": 46697.0,
-        "ema20_slope_pct": 0.111,
-        "bb_mid": 46757.91,
-        "bb_upper": 47039.9,
-        "bb_lower": 46475.92,
-        "bb_width_pct": 1.206,
-        "vol_ratio_vs_50": 0.394,
-        "taker_buy_share": 0.498,
-        "range_pct_last": 0.27,
-        "drawdown_from_48h_high_pct": -1.42
-      },
-      "book": {
-        "best_bid": 46768.61,
-        "best_ask": 46768.62,
-        "mid": 46768.62,
-        "spread_bps": 0.002,
-        "bid_btc_0.1pct": 50.985,
-        "ask_btc_0.1pct": 64.34,
-        "imbalance_0.1pct": -0.116,
-        "bid_btc_0.5pct": 241.7,
-        "ask_btc_0.5pct": 266.728,
-        "imbalance_0.5pct": -0.049,
-        "bid_btc_1.0pct": 281.104,
-        "ask_btc_1.0pct": 310.366,
-        "imbalance_1.0pct": -0.049,
-        "largest_bid_wall": {
-          "price": 45700.0,
-          "btc": 152.231
-        },
-        "largest_ask_wall": {
-          "price": 47988.0,
-          "btc": 150.064
-        }
-      }
-    },
-    {
-      "candle_t": 1797904800000,
-      "called": "CHOPPY",
-      "p": 0.9144273706892369,
-      "actual": "TRENDING",
-      "q_version": 7,
-      "snapshot": "1797904800000.png",
-      "candle": {
-        "close": 45047.86,
-        "ret_1": -0.084,
-        "ret_12": 0.084,
-        "ret_48": -0.084,
-        "atr": 161.26,
-        "atr_pct": 0.358,
-        "atr_ratio_vs_100": 0.855,
-        "realized_vol_24_pct": 0.221,
-        "adx14": 20.36,
-        "rsi14": 56.45,
-        "ema20": 44972.77,
-        "ema50": 45035.05,
-        "ema20_slope_pct": -0.013,
-        "bb_mid": 44985.07,
-        "bb_upper": 45161.69,
-        "bb_lower": 44808.45,
-        "bb_width_pct": 0.785,
-        "vol_ratio_vs_50": 0.513,
-        "taker_buy_share": 0.638,
-        "range_pct_last": 0.266,
-        "drawdown_from_48h_high_pct": -0.95
-      },
-      "book": {
-        "best_bid": 45040.38,
-        "best_ask": 45040.39,
-        "mid": 45040.38,
-        "spread_bps": 0.002,
-        "bid_btc_0.1pct": 69.287,
-        "ask_btc_0.1pct": 86.27,
-        "imbalance_0.1pct": -0.109,
-        "bid_btc_0.5pct": 250.338,
-        "ask_btc_0.5pct": 262.053,
-        "imbalance_0.5pct": -0.023,
-        "bid_btc_1.0pct": 479.447,
-        "ask_btc_1.0pct": 422.546,
-        "imbalance_1.0pct": 0.063,
-        "largest_bid_wall": {
-          "price": 44611.0,
-          "btc": 100.112
-        },
-        "largest_ask_wall": {
-          "price": 46288.0,
-          "btc": 150.002
-        }
-      }
-    },
-    {
-      "candle_t": 1797768900000,
-      "called": "TRENDING",
-      "p": 0.9141008104627816,
-      "actual": "PANIC",
-      "q_version": 7,
-      "snapshot": "1797768900000.png",
-      "candle": {
-        "close": 46566.72,
-        "ret_1": 0.25,
-        "ret_12": 0.124,
-        "ret_48": -0.731,
-        "atr": 123.56,
-        "atr_pct": 0.265,
-        "atr_ratio_vs_100": 0.865,
-        "realized_vol_24_pct": 0.157,
-        "adx14": 18.41,
-        "rsi14": 59.05,
-        "ema20": 46500.14,
-        "ema50": 46598.5,
-        "ema20_slope_pct": 0.021,
-        "bb_mid": 46503.71,
-        "bb_upper": 46663.42,
-        "bb_lower": 46344.0,
-        "bb_width_pct": 0.687,
-        "vol_ratio_vs_50": 1.792,
-        "taker_buy_share": 0.705,
-        "range_pct_last": 0.352,
-        "drawdown_from_48h_high_pct": -1.089
-      },
-      "book": {
-        "best_bid": 46565.71,
-        "best_ask": 46565.72,
-        "mid": 46565.71,
-        "spread_bps": 0.002,
-        "bid_btc_0.1pct": 85.235,
-        "ask_btc_0.1pct": 56.097,
-        "imbalance_0.1pct": 0.206,
-        "bid_btc_0.5pct": 297.172,
-        "ask_btc_0.5pct": 220.237,
-        "imbalance_0.5pct": 0.149,
-        "bid_btc_1.0pct": 349.92,
-        "ask_btc_1.0pct": 266.122,
-        "imbalance_1.0pct": 0.136,
-        "largest_bid_wall": {
-          "price": 45700.0,
-          "btc": 169.271
-        },
-        "largest_ask_wall": {
-          "price": 47500.0,
-          "btc": 18.556
-        }
-      }
-    },
-    {
-      "candle_t": 1797897600000,
-      "called": "CHOPPY",
-      "p": 0.9121082987185258,
-      "actual": "TRENDING",
-      "q_version": 7,
-      "snapshot": "1797897600000.png",
-      "candle": {
-        "close": 44960.41,
-        "ret_1": -0.194,
-        "ret_12": 0.134,
-        "ret_48": -0.163,
-        "atr": 136.51,
-        "atr_pct": 0.304,
-        "atr_ratio_vs_100": 0.702,
-        "realized_vol_24_pct": 0.181,
-        "adx14": 19.08,
-        "rsi14": 49.76,
-        "ema20": 44952.69,
-        "ema50": 45052.15,
-        "ema20_slope_pct": 0.049,
-        "bb_mid": 44891.49,
-        "bb_upper": 45174.86,
-        "bb_lower": 44608.13,
-        "bb_width_pct": 1.262,
-        "vol_ratio_vs_50": 0.443,
-        "taker_buy_share": 0.33,
-        "range_pct_last": 0.197,
-        "drawdown_from_48h_high_pct": -1.142
-      },
-      "book": {
-        "best_bid": 44956.3,
-        "best_ask": 44956.31,
-        "mid": 44956.31,
-        "spread_bps": 0.002,
-        "bid_btc_0.1pct": 61.501,
-        "ask_btc_0.1pct": 52.924,
-        "imbalance_0.1pct": 0.075,
-        "bid_btc_0.5pct": 228.607,
-        "ask_btc_0.5pct": 287.142,
-        "imbalance_0.5pct": -0.113,
-        "bid_btc_1.0pct": 253.191,
-        "ask_btc_1.0pct": 309.536,
-        "imbalance_1.0pct": -0.1,
-        "largest_bid_wall": {
-          "price": 44468.0,
-          "btc": 96.265
-        },
-        "largest_ask_wall": {
-          "price": 46288.0,
-          "btc": 150.002
+          "price": 50000.0,
+          "btc": 137.884
         }
       }
     }
   ],
   "takes_that_stopped": [],
   "skips_that_would_have_won": [
-    {
-      "trade_id": "3a4606bb91e4",
-      "take_p": 0.2525404468935861,
-      "regime_p": 0.7035789208223934,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "MARKET",
-      "outcome": "TARGET",
-      "r": 1.7678017343209582,
-      "book_control": "BUYERS"
-    },
     {
       "trade_id": "cb65ed782006",
       "take_p": 0.08006274014758125,
@@ -936,18 +925,19 @@
     }
   ],
   "confusion": {
+    "CHOPPY": {
+      "PANIC": 38,
+      "CHOPPY": 356,
+      "TRENDING": 150
+    },
     "TRENDING": {
-      "CHOPPY": 80,
-      "TRENDING": 26,
+      "CHOPPY": 71,
+      "TRENDING": 20,
       "PANIC": 21
     },
-    "CHOPPY": {
-      "CHOPPY": 320,
-      "TRENDING": 165,
-      "PANIC": 46
-    },
     "PANIC": {
-      "CHOPPY": 1
+      "CHOPPY": 2,
+      "TRENDING": 1
     }
   }
 }
