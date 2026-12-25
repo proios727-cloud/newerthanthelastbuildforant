@@ -814,17 +814,6 @@
   "takes_that_stopped": [],
   "skips_that_would_have_won": [
     {
-      "trade_id": "cb65ed782006",
-      "take_p": 0.08006274014758125,
-      "regime_p": 0.684856975123295,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "WAIT",
-      "outcome": "TARGET",
-      "r": 0.8140645043569218,
-      "book_control": "BALANCED"
-    },
-    {
       "trade_id": "1a75c12e44c7",
       "take_p": 0.346835196018219,
       "regime_p": 0.7826491101964512,
@@ -926,17 +915,17 @@
   ],
   "confusion": {
     "CHOPPY": {
-      "PANIC": 38,
-      "CHOPPY": 356,
-      "TRENDING": 150
+      "TRENDING": 169,
+      "CHOPPY": 376,
+      "PANIC": 27
     },
     "TRENDING": {
-      "CHOPPY": 71,
-      "TRENDING": 20,
-      "PANIC": 21
+      "PANIC": 14,
+      "CHOPPY": 41,
+      "TRENDING": 30
     },
     "PANIC": {
-      "CHOPPY": 2,
+      "CHOPPY": 1,
       "TRENDING": 1
     }
   }
