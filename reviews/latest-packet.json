@@ -814,50 +814,6 @@
   "takes_that_stopped": [],
   "skips_that_would_have_won": [
     {
-      "trade_id": "1a75c12e44c7",
-      "take_p": 0.346835196018219,
-      "regime_p": 0.7826491101964512,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "LIMIT",
-      "outcome": "TARGET",
-      "r": 1.6228492595555,
-      "book_control": "BALANCED"
-    },
-    {
-      "trade_id": "394a075cd563",
-      "take_p": 0.38885472383662234,
-      "regime_p": 0.710834654159903,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "LIMIT",
-      "outcome": "TARGET",
-      "r": 1.557447012771174,
-      "book_control": "BALANCED"
-    },
-    {
-      "trade_id": "331fc320934a",
-      "take_p": 0.43259362675528606,
-      "regime_p": 0.628923237323761,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "LIMIT",
-      "outcome": "TARGET",
-      "r": 1.6376019786383076,
-      "book_control": "BUYERS"
-    },
-    {
-      "trade_id": "fa83ad7152a3",
-      "take_p": 0.25254026807964647,
-      "regime_p": 0.7447196785753989,
-      "playbook": "mean_reversion",
-      "decision": "SKIP",
-      "entry": "LIMIT",
-      "outcome": "TARGET",
-      "r": 1.5221413882438342,
-      "book_control": "BALANCED"
-    },
-    {
       "trade_id": "13e0520e5519",
       "take_p": 0.07003405206032291,
       "regime_p": 0.7321123480796814,
@@ -911,18 +867,29 @@
       "outcome": "TARGET",
       "r": 0.9873279607021349,
       "book_control": "BUYERS"
+    },
+    {
+      "trade_id": "2541c5362705",
+      "take_p": 0.5439683036813645,
+      "regime_p": 0.82351704905978,
+      "playbook": "mean_reversion",
+      "decision": "SKIP",
+      "entry": "LIMIT",
+      "outcome": "TARGET",
+      "r": 1.980067762680621,
+      "book_control": "BALANCED"
     }
   ],
   "confusion": {
     "CHOPPY": {
-      "TRENDING": 169,
-      "CHOPPY": 376,
-      "PANIC": 27
+      "TRENDING": 168,
+      "CHOPPY": 358,
+      "PANIC": 33
     },
     "TRENDING": {
-      "PANIC": 14,
-      "CHOPPY": 41,
-      "TRENDING": 30
+      "CHOPPY": 51,
+      "TRENDING": 34,
+      "PANIC": 13
     },
     "PANIC": {
       "CHOPPY": 1,
