@@ -1,0 +1,1 @@
+{"day": "2026-12-31", "closed_trades": 1, "pnl": -12.61, "win_rate": 0.0, "regime_scored": 659, "regime_accuracy": 0.543, "brier": 0.662, "take_n": 1, "take_avg_r": -1.0, "skip_n": 29, "skip_avg_r": 0.09, "tuned": {}, "drex_errors": 0, "log_ok": true}
