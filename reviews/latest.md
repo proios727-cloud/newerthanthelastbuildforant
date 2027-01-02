@@ -1,32 +1,32 @@
-# Review 2027-01-01  (BTCUSDT 15m, last 168h)
+# Review 2027-01-02  (BTCUSDT 15m, last 168h)
 
-- Log integrity: OK (6326 records); 3 fork(s) from concurrent writes at line(s) 1322, 1445, 1567, nothing missing
+- Log integrity: OK (6449 records); 3 fork(s) from concurrent writes at line(s) 1322, 1445, 1567, nothing missing
 - Drex errors: none
 - Paper P&L (closed): -12.61 over 1 trades, win rate 0%
 
 ## Regime calls vs realized (next 12 candles)
-Scored 659; accuracy 55.4%; mean Brier 0.648 (lower is better, 0.667 = uniform)
+Scored 659; accuracy 57.2%; mean Brier 0.633 (lower is better, 0.667 = uniform)
 
 | called \ actual | TRENDING | CHOPPY | PANIC |
 |---|---|---|---|
-| TRENDING | 28 | 62 | 30 |
-| CHOPPY | 128 | 337 | 74 |
+| TRENDING | 27 | 48 | 34 |
+| CHOPPY | 136 | 350 | 64 |
 | PANIC | 0 | 0 | 0 |
 
 ## TAKE / SKIP replay (resolved signals)
 | decision | n | avg R | total R |
 |---|---|---|---|
-| SKIP | 35 | -0.03 | -1.15 |
+| SKIP | 42 | -0.20 | -8.58 |
 | TAKE | 1 | -1.00 | -1.00 |
 
 ## TAKE threshold sweep
 | p ≥ | n | avg R | total R |
 |---|---|---|---|
-| 0.40 | 12 | -0.752 | -9.02 |
-| 0.45 | 10 | -0.702 | -7.02 |
-| 0.50 | 8 | -0.627 | -5.02 |
-| 0.55 | 3 | -1.0 | -3.0 |
-| 0.60 | 1 | -1.0 | -1.0 |
+| 0.40 | 13 | -0.804 | -10.45 |
+| 0.45 | 12 | -0.788 | -9.45 |
+| 0.50 | 8 | -1.0 | -8.0 |
+| 0.55 | 4 | -1.0 | -4.0 |
+| 0.60 | 2 | -1.0 | -2.0 |
 | 0.65 | 1 | -1.0 | -1.0 |
 | 0.70 | 0 | — | 0 |
 | 0.75 | 0 | — | 0 |
@@ -42,14 +42,14 @@ Scored 659; accuracy 55.4%; mean Brier 0.648 (lower is better, 0.667 = uniform)
 ## Threshold changes: none (current take 0.65, regime 0.6)
 
 ## Question version in use: 7
-Worst regime misses written to review-2027-01-01-packet.json for question rewriting.
+Worst regime misses written to review-2027-01-02-packet.json for question rewriting.
 
 ## Swing desks
-Latest closed 4h candle 2026-12-31 20:00Z, BTC 49,383.
+Latest closed 4h candle 2027-01-01 20:00Z, BTC 47,381.
 
-- **trend**: value 10,000.00, exposure 0%, entries 0, updated 2026-12-31 20:00Z. flat, EMA20d 48.9k below EMA50d 54.4k; enters long when EMA20d crosses above
-- **volgate_trend**: value 10,000.00, exposure 0%, entries 0, updated 2026-12-31 20:00Z. flat, EMA20d 48.9k below EMA50d 54.4k; enters long when EMA20d crosses above
-- **pullback**: value 10,000.00, exposure 0%, entries 0, updated 2026-12-31 20:00Z. flat, close 49.4k below EMA50d 54.4k, RSI 48; needs close back above EMA50d and RSI below 35
-- **breakout**: value 9,647.08, exposure 100%, entries 1, updated 2026-12-31 20:00Z. long, close 49.4k above 10d low 45.0k; exits on a close below it
-- **range_revert**: value 10,000.00, exposure 0%, entries 0, updated 2026-12-31 20:00Z. flat, ADX 26 (trending, needs <20), close 49.4k vs lower band 47.1k; enters when ADX < 20 and close is below the band
-- **shock_rebound**: value 8,258.42, exposure 0%, entries 1, updated 2026-12-31 20:00Z. flat, 6-bar move -0.7 ATR (needs below -4), ATR 0.98x its 100-bar avg (needs >1.3x); enters on a sharp drop while volatility is elevated
+- **trend**: value 10,000.00, exposure 0%, entries 0, updated 2027-01-01 20:00Z. flat, EMA20d 48.9k below EMA50d 54.2k; enters long when EMA20d crosses above
+- **volgate_trend**: value 10,000.00, exposure 0%, entries 0, updated 2027-01-01 20:00Z. flat, EMA20d 48.9k below EMA50d 54.2k; enters long when EMA20d crosses above
+- **pullback**: value 10,000.00, exposure 0%, entries 0, updated 2027-01-01 20:00Z. flat, close 47.4k below EMA50d 54.2k, RSI 23; needs close back above EMA50d
+- **breakout**: value 9,256.00, exposure 100%, entries 1, updated 2027-01-01 20:00Z. long, close 47.4k above 10d low 46.7k; exits on a close below it
+- **range_revert**: value 10,000.00, exposure 0%, entries 0, updated 2027-01-01 20:00Z. flat, ADX 27 (trending, needs <20), close 47.4k vs lower band 47.1k; enters when ADX < 20 and close is below the band
+- **shock_rebound**: value 8,258.42, exposure 0%, entries 1, updated 2027-01-01 20:00Z. flat, 6-bar move -2.2 ATR (needs below -4), ATR 0.98x its 100-bar avg (needs >1.3x); enters on a sharp drop while volatility is elevated
